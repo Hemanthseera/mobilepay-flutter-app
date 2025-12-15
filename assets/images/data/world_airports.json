@@ -1,0 +1,5 @@
+[
+  {"iata":"HYD","icao":"VOHS","name":"Rajiv Gandhi International Airport","city":"Hyderabad","country":"India","lat":17.2313,"lon":78.4294},
+  {"iata":"DEL","icao":"VIDP","name":"Indira Gandhi International Airport","city":"New Delhi","country":"India","lat":28.5562,"lon":77.1000},
+  {"iata":"LHR","icao":"EGLL","name":"Heathrow Airport","city":"London","country":"United Kingdom","lat":51.4706,"lon":-0.4619}
+]

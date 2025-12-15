@@ -1,0 +1,14 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "districts": ["Anantapur","Chittoor","East Godavari","Guntur","Krishna","Kurnool"]
+  },
+  {
+    "state": "Telangana",
+    "districts": ["Adilabad","Bhadradri Kothagudem","Hyderabad","Karimnagar","Khammam","Nalgonda"]
+  },
+  {
+    "state": "Karnataka",
+    "districts": ["Bengaluru Urban","Mysuru","Mangalore","Hubli-Dharwad","Belagavi"]
+  }
+]

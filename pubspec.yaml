@@ -1,0 +1,51 @@
+name: mobile_pay_frontend
+description: A MobilePay Flutter frontend.
+publish_to: "none" # private project
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.5
+
+  # HTTP client
+  http: ^1.6.0
+
+  # Internationalization / date formatting
+  intl: ^0.20.2
+
+  # UI helpers
+  flutter_typeahead: ^5.2.0
+  flutter_datetime_picker: ^1.5.1
+
+  # Biometric login + secure token storage
+  # Upgraded to current major releases that match the biometric_service implementation
+  local_auth: ^3.0.0
+  flutter_secure_storage: ^10.0.0
+
+  # If a plugin pulls an older flutter_keyboard_visibility we explicitly add a compatible version.
+  flutter_keyboard_visibility: ^6.0.0
+
+  # (optional) if you later need file/paths
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Keep linting stable for your current SDK
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/data/india_states_districts.json
+    - assets/data/world_airports.json
